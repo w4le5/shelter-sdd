@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "name": "Барсик",
+    "species": "cat",
+    "ageMonths": 6,
+    "sex": "male",
+    "photo": "/photos/cat.svg",
+    "description": "Игривый рыжий котёнок. Любит гоняться за бантиком и спать на руках.",
+    "status": "available"
+  },
+  {
+    "id": 2,
+    "name": "Мурка",
+    "species": "cat",
+    "ageMonths": 11,
+    "sex": "female",
+    "photo": "/photos/cat.svg",
+    "description": "Ласковая серая кошечка. Приучена к лотку и когтеточке.",
+    "status": "available"
+  },
+  {
+    "id": 3,
+    "name": "Симба",
+    "species": "cat",
+    "ageMonths": 12,
+    "sex": "male",
+    "photo": "/photos/cat.svg",
+    "description": "Спокойный пушистый кот. Хорошо ладит с детьми.",
+    "status": "available"
+  },
+  {
+    "id": 4,
+    "name": "Луна",
+    "species": "cat",
+    "ageMonths": 36,
+    "sex": "female",
+    "photo": "/photos/cat.svg",
+    "description": "Чёрная кошка с зелёными глазами. Немного стеснительная, но быстро привыкает.",
+    "status": "available"
+  },
+  {
+    "id": 5,
+    "name": "Багира",
+    "species": "cat",
+    "ageMonths": 84,
+    "sex": "female",
+    "photo": "/photos/cat.svg",
+    "description": "Мудрая взрослая кошка. Ищет тихий дом и тёплое место у окна.",
+    "status": "available"
+  },
+  {
+    "id": 6,
+    "name": "Шарик",
+    "species": "dog",
+    "ageMonths": 4,
+    "sex": "male",
+    "photo": "/photos/dog.svg",
+    "description": "Весёлый щенок-непоседа. Уже знает команду «сидеть».",
+    "status": "available"
+  },
+  {
+    "id": 7,
+    "name": "Рекс",
+    "species": "dog",
+    "ageMonths": 60,
+    "sex": "male",
+    "photo": "/photos/dog.svg",
+    "description": "Преданный пёс средних размеров. Отлично ходит на поводке.",
+    "status": "available"
+  },
+  {
+    "id": 8,
+    "name": "Белка",
+    "species": "dog",
+    "ageMonths": 61,
+    "sex": "female",
+    "photo": "/photos/dog.svg",
+    "description": "Добрая собака с рыжими пятнами. Любит долгие прогулки.",
+    "status": "available"
+  },
+  {
+    "id": 9,
+    "name": "Бим",
+    "species": "dog",
+    "ageMonths": 24,
+    "sex": "male",
+    "photo": "/photos/dog.svg",
+    "description": "Энергичный молодой пёс. Подойдёт активной семье.",
+    "status": "available"
+  },
+  {
+    "id": 10,
+    "name": "Дружок",
+    "species": "dog",
+    "ageMonths": 120,
+    "sex": "male",
+    "photo": "/photos/dog.svg",
+    "description": "Спокойный пожилой пёс. Ищет хозяина, с которым можно неспешно гулять.",
+    "status": "available"
+  },
+  {
+    "id": 11,
+    "name": "Пушок",
+    "species": "other",
+    "ageMonths": 8,
+    "sex": "male",
+    "photo": "/photos/other.svg",
+    "description": "Молодой кролик с белой шёрсткой. Любит морковку и свежее сено.",
+    "status": "available"
+  },
+  {
+    "id": 12,
+    "name": "Снежка",
+    "species": "other",
+    "ageMonths": 30,
+    "sex": "female",
+    "photo": "/photos/other.svg",
+    "description": "Спокойная крольчиха. Привыкла к рукам и не боится людей.",
+    "status": "available"
+  },
+  {
+    "id": 13,
+    "name": "Рыжик",
+    "species": "other",
+    "ageMonths": 18,
+    "sex": "male",
+    "photo": "/photos/other.svg",
+    "description": "Морская свинка с рыжим окрасом. Забавно посвистывает, когда слышит шаги.",
+    "status": "available"
+  },
+  {
+    "id": 14,
+    "name": "Ушастик",
+    "species": "other",
+    "ageMonths": 66,
+    "sex": "female",
+    "photo": "/photos/other.svg",
+    "description": "Взрослый вислоухий кролик. Спокойный и неприхотливый.",
+    "status": "available"
+  }
+]
