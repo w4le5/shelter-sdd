@@ -290,3 +290,82 @@ a {
   border-color: rgba(59, 130, 246, 0.7);
 }
 
+.staff-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  color: var(--text-h);
+}
+
+.staff-table th,
+.staff-table td {
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+.staff-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.staff-actions button {
+  font: inherit;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+@media (max-width: 800px) {
+  .staff-table,
+  .staff-table tbody,
+  .staff-table tr,
+  .staff-table td {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  /* Заголовки скрыты визуально, но остаются для скринридеров. */
+  .staff-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+
+  .staff-table tr {
+    margin-bottom: 16px;
+    padding: 8px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+  }
+
+  .staff-table td {
+    display: flex;
+    gap: 12px;
+    justify-content: space-between;
+    padding: 6px 4px;
+    border-bottom: none;
+  }
+
+  .staff-table td::before {
+    content: attr(data-label);
+    flex: 0 0 40%;
+    font-weight: 600;
+  }
+
+  .staff-table td > * {
+    flex: 1 1 auto;
+    min-width: 0;
+    text-align: right;
+  }
+
+  .staff-actions {
+    justify-content: flex-end;
+  }
+}
+
