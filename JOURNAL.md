@@ -12,3 +12,4 @@
 | 6 | 17.12 14:33 | T06 | TODO | TODO | TODO | TODO |
 | 7 | 17.12 14:35 | T07 | TODO | TODO | TODO | TODO |
 | 8 | 17.12 14:41 | T08 | TODO | TODO | TODO | TODO |
+| 9 | 17.12 14:44 | T09 | TODO | TODO | TODO | TODO |
