@@ -1,0 +1,12 @@
+- name: anthropic/claude-sonnet-5-5
+  edit_format: diff
+  use_temperature: false
+  weak_model_name: anthropic/claude-haiku-5-5
+  extra_params:
+    max_tokens: 16000
+
+- name: anthropic/claude-haiku-5-5
+  edit_format: diff
+  use_temperature: false
+  extra_params:
+    max_tokens: 8000

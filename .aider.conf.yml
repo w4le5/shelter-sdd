@@ -1,0 +1,14 @@
+# Модель — Claude через API (ключ ANTHROPIC_API_KEY в .env)
+model: anthropic/claude-sonnet-5-5
+weak-model: anthropic/claude-haiku-5-5
+env-file: .env
+
+# Правила и спека всегда в контексте (только для чтения)
+read:
+  - AGENTS.md
+  - specs/spec.md
+
+auto-commits: true
+gitignore: false
+check-update: false
+analytics-disable: true

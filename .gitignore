@@ -1,0 +1,8 @@
+node_modules
+dist
+*.tsbuildinfo
+.env
+.aider.chat.history.md
+.aider.input.history
+.aider.tags.cache*
+.DS_Store
